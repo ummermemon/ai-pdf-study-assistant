@@ -53,7 +53,7 @@ The application will follow this workflow:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/ai-pdf-study-assistant.git
+git clone https://github.com/ummermemon/ai-pdf-study-assistant.git
 ```
 
 ### 2. Navigate to the project directory
